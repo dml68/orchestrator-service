@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/dml68/orchestrator-service#readme",
   "dependencies": {
+    "cors": "^2.8.6",
     "dotenv": "^17.0.0",
     "express": "^5.1.0"
   }
